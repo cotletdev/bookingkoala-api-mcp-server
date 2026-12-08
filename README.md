@@ -90,7 +90,7 @@ These are real jobs BookingKoala users asked about. Cotlet lets ChatGPT, Claude 
 
 #### How do I sync every BookingKoala booking to Google Calendar, including edits and cancellations, so my calendar stays in step?
 
-Partly. BookingKoala has a Google Calendar sync setting, and owners report edits and cancellations drifting. With Cotlet, your agent compares upcoming BookingKoala bookings with your Google Calendar, signed in in the same Cloud Browser, and fixes the events that differ. Nothing changes until you say yes.
+Yes. BookingKoala has a Google Calendar sync setting, and owners report edits and cancellations drifting. With Cotlet, an automation compares upcoming bookings with your Google Calendar every hour in the cloud and fixes the events that differ. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare next week's BookingKoala bookings with my Google Calendar and list events that are missing, moved or cancelled. Show me before fixing."
 
@@ -106,13 +106,13 @@ As an API endpoint: Yes. Save the overlap check as an endpoint in Cotlet and cal
 
 #### Can AI mark a BookingKoala booking as paid or reschedule it for me?
 
-Partly. BookingKoala's Zapier app gives triggers, not these actions. With Cotlet, your agent reschedules a booking or notes a payment in your signed-in account. Charging cards stays in BookingKoala and Cotlet does not pay. Nothing changes until you say yes.
+Yes. BookingKoala's Zapier app gives triggers, not these actions. With Cotlet, your agent reschedules a booking or marks a payment received in your signed-in account. Charging cards stays in BookingKoala. Nothing is changed until you say yes to the action once. After that it runs on its own.
 
 Ask your agent: "Reschedule the BookingKoala booking for Dana Whitfield to Friday at 10:00 and show me the change before saving. Do not charge anything."
 
 #### How do I get an owner app for BookingKoala so I can change bookings from my phone?
 
-Partly. BookingKoala's mobile app is for providers and owners ask for an admin app on its idea board. With Cotlet, you ask ChatGPT or Claude on your phone to check or change bookings in your signed-in account. Nothing changes until you say yes.
+Yes. BookingKoala's mobile app is for providers and owners ask for an admin app on its idea board. With Cotlet, you ask ChatGPT or Claude on your phone to check or change bookings in your signed-in account. Nothing is changed until you say yes to each kind of change once. After that it runs on its own.
 
 Ask your agent: "Show me today's BookingKoala bookings with provider and address, and move the 2 pm job to tomorrow if I say yes."
 
@@ -136,7 +136,7 @@ As an API endpoint: Yes. Save the leads check as an endpoint in Cotlet and call 
 
 #### How do I connect BookingKoala to GoHighLevel so new leads, customers and booking status move both ways?
 
-Partly. BookingKoala has no native GoHighLevel link. With Cotlet, your agent copies new leads and customers between BookingKoala and GoHighLevel, signed in in the same Cloud Browser, and updates booking status. Nothing changes until you say yes.
+Yes. BookingKoala has no native GoHighLevel link. With Cotlet, an automation copies new leads and customers between BookingKoala and GoHighLevel every 15 minutes in the cloud, both signed in in your Cloud Browser, and updates booking status. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare new BookingKoala customers with GoHighLevel contacts and list the ones missing in GoHighLevel. Show me before adding them."
 
@@ -190,7 +190,7 @@ As an API endpoint: Yes. Save the day's booking read as an endpoint in Cotlet an
 
 #### How do I connect BookingKoala to QuickBooks Online so invoices and payments land in my books without retyping?
 
-Partly. BookingKoala has a QuickBooks overview and an Invoices module. With Cotlet, your agent reads invoices and payments in BookingKoala, compares them with QuickBooks, signed in in the same Cloud Browser, and lists what is missing. Nothing changes until you say yes.
+Yes. BookingKoala has a QuickBooks overview and an Invoices module. With Cotlet, an automation reads new invoices and payments in BookingKoala every day and adds the missing ones in QuickBooks, both signed in in your Cloud Browser. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare this month's BookingKoala invoices and payments with QuickBooks Online and list the ones missing in QuickBooks. Show me before adding any."
 
